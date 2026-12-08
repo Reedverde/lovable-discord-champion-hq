@@ -13,6 +13,8 @@ Working article drafts live as Google Docs in the Drive folder [Lovable Discord 
 - [research/server-findings-2026-11-30.md](research/server-findings-2026-11-30.md) — read-only server observations from November 30, 2026
 - [plan/major-benefit-plan.md](plan/major-benefit-plan.md) — the ranked plan
 - [plan/tracking.md](plan/tracking.md) — what to track weekly and what to watch
+- [plan/opportunities.md](plan/opportunities.md) — Possible areas to solve and grow
+- [plan/fast-answer-bot-proposal.md](plan/fast-answer-bot-proposal.md) — Proposal: fast answers for Lovable Discord support
 - [articles/01-credits.md](articles/01-credits.md) — How do Lovable credits work, and how do you stop burning them?
 - [articles/02-build-errors.md](articles/02-build-errors.md) — How do you fix common Lovable build errors, and when should you revert instead of re-prompting?
 - [articles/03-prompting.md](articles/03-prompting.md) — How do you prompt Lovable to get better results on the first try?
